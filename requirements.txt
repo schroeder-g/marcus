@@ -1,0 +1,4 @@
+pinecone-client
+streamlit
+openai
+langchain
